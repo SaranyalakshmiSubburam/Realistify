@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyper-Realistic Mockup Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hyper-Realistic Product Mockup Generator</h1>
+
+        <!-- Step 1: Product Type -->
+        <div class="step" id="step-1">
+            <h2>Step 1: Select Product Type</h2>
+            <select id="product-type">
+                <option value="luxury fashion accessory">Luxury Fashion Accessory</option>
+                <option value="tech gadget">Tech Gadget</option>
+                <option value="premium handbag">Premium Handbag</option>
+            </select>
+            <button class="next-btn" onclick="nextStep(1)">Next</button>
+        </div>
+
+        <!-- Step 2: Material/Texture -->
+        <div class="step" id="step-2" style="display: none;">
+            <h2>Step 2: Select Material/Texture</h2>
+            <select id="material">
+                <option value="smooth leather">Smooth Leather</option>
+                <option value="brushed metal">Brushed Metal</option>
+                <option value="glossy glass">Glossy Glass</option>
+            </select>
+            <button class="next-btn" onclick="nextStep(2)">Next</button>
+        </div>
+
+        <!-- Step 3: Lighting Setup -->
+        <div class="step" id="step-3" style="display: none;">
+            <h2>Step 3: Select Lighting Setup</h2>
+            <select id="lighting">
+                <option value="soft diffused lighting">Soft Diffused Lighting</option>
+                <option value="sharp spotlight">Sharp Spotlight</option>
+                <option value="ambient backlighting">Ambient Backlighting</option>
+            </select>
+            <button class="next-btn" onclick="nextStep(3)">Next</button>
+        </div>
+
+        <!-- Review Generated Prompt -->
+        <div id="generated-prompt" style="display: none;">
+            <h2>Your Generated Prompt:</h2>
+            <p id="final-prompt"></p>
+            <button class="approve-btn" onclick="approve()">Approve</button>
+        </div>
+
+        <!-- Loader Screen -->
+        <div id="loading-screen" style="display: none;">
+            <div class="loader"></div>
+            <p>Generating Mockup...</p>
+        </div>
+
+        <div class="floating-btn">
+            <button class="generate-btn" onclick="generatePrompt()">Generate Mockup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
